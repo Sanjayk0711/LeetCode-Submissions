@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0704-binary-search) |
 | [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0344-reverse-string) |
 | [2540-minimum-common-value](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/2540-minimum-common-value) |
 ## Sorting
@@ -50,6 +52,7 @@
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
