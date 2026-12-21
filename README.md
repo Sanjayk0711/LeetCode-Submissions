@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0001-two-sum) |
+| [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0704-binary-search](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0704-binary-search) |
 | [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
 | [2540-minimum-common-value](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/2540-minimum-common-value) |
@@ -21,10 +22,12 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [2540-minimum-common-value](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/2540-minimum-common-value) |
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
 ## Counting Sort
 |  |
@@ -33,5 +36,10 @@
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
