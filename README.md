@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [0704-binary-search](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0704-binary-search) |
+| [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
 | [2540-minimum-common-value](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
@@ -21,4 +22,16 @@
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/2540-minimum-common-value) |
+## Sorting
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
