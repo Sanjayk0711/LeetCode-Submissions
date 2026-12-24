@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0001-two-sum) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0075-sort-colors](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0268-missing-number) |
@@ -14,6 +15,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/0704-binary-search) |
 | [2540-minimum-common-value](https://github.com/Sanjayk0711/LeetCode-Submissions/tree/master/2540-minimum-common-value) |
